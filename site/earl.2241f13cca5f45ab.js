@@ -1,1 +1,1 @@
-'use strict';{const tag=document.createElement('script');tag.src='earl.4186a1446c42ec07.js';document.head.appendChild(tag)}
+'use strict';{const u=new URL(location.href);if(!u.searchParams.has('earl_refresh')){u.searchParams.set('earl_refresh','cloud');location.replace(u.href)}else{document.getElementById('content').textContent='Please reload this page to get the latest game reader.'}}
